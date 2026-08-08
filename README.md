@@ -1,3 +1,5 @@
+
+
 # NestJS v7 Boilerplate
 
 [![NestJS Boilerplate](https://img.shields.io/badge/NestJS-Boilerplate-blue.svg?longCache=true&style=flat-square)](https://github.com/aneudysamparo/NestJS-Boilerplate)
@@ -8,7 +10,7 @@
 
 ```bash
 # 1. Clone the repository or click on "Use this template" button.
-git clone https://github.com/AneudysAmparo/nest-boilerplate.git myproject
+git clone https://github.com/aneudysamparo/NestJS-Boilerplate.git myproject
 
 # 2. Enter your newly-cloned folder.
 cd myproject
@@ -64,5 +66,3 @@ cat jwtRS256.key.pub
 ## Documentation
 
 Coming soon...
-
-
